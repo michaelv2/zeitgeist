@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-11-30",
+  "themes": [
+    {
+      "id": "equity-rate-reconciliation",
+      "label": "Equity-Rate Reconciliation - Full Puts Held; HY at 3.77%",
+      "first_seen": "2026-10-07",
+      "last_updated": "2026-11-30",
+      "status": "building",
+      "stance": "HY spreads widened a further 5bp to 3.77% (96th percentile, 3-year), now 110bp wider over 3 months — larger than 96% of past 3-month moves. Spreads widening while risk-free yields fall signals default/growth pricing, not a rate shock. Full SPY/QQQ puts held; HY is 23bp from the 4.00% take-profit level, which moved 24bp in a single day on Nov 20. AI-bubble-burst odds at 15%. NFCI still loose at -0.444, no new reading this week. Rule unchanged: HY at 4.00% = take profits on one-third of puts, roll strikes down.",
+      "tell": "HY falling back below 3.20% while real yields stay high = reassess full-hedge thesis. HY reaching 4.00% = take profits on one-third of puts, roll strikes down. Dec 23 Q3 corporate profits weak with HY at/above 3.50% = maintain full hedges."
+    },
+    {
+      "id": "front-end-2027-repricing",
+      "label": "2027 Hike Path Repricing - Steepener Stays at Half; Dec 9 Dot Risk",
+      "first_seen": "2026-11-20",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "2s10s at 25bp, 5bp from the 20bp stop. Dec 2026 hike at 95.2% odds (4.25% upper bound) settled. Continuing-claims spike reversed (1.792M to 1.697M), weakening the growth-scare leg. Hawkish 2027 dots on Dec 9 — set without the Nov CPI — are the main risk of hitting the stop. Steepener stays at half size. Dec 4 unemployment at 4.3% or higher = rebuild to full; 4.2% = ambiguous, stays half; 4.1% or lower with weak payrolls = supply story, hawkish for 2027.",
+      "tell": "Dec 4 unemployment at 4.3% or higher = rebuild steepener to full. Dec 9 hawkish 2027 dots = 2s10s through 20bp stop, close. Dec 10 core CPI at 0.20% or lower = press steepener aggressively."
+    },
+    {
+      "id": "core-inflation-trajectory",
+      "label": "Core Inflation Trajectory - Hike Locked; Breakeven/Oil Divergence Widens",
+      "first_seen": "2026-06-12",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "October core CPI +0.30% MoM and core PCE +0.29% MoM (~3.6-3.7% annualized) — core has not moved. The 5-year breakeven fell 29bp in a month (bigger than 91% of past monthly moves) to 2.16%, driven by WTI's 11% drop to $82; that oil-driven disinflation component is expected to reverse. FOMC sets dot plot Dec 9 without the Nov CPI (Dec 10), risking a soft-headline disinflation rally immediately after a hawkish Fed. Real policy rate barely positive: effective fed funds 3.88% vs. core PCE ~3.6%. False-disinflation risk on Dec 10 is elevated.",
+      "tell": "Dec 10 core CPI at 0.30% or higher = confirms TIP call, fade any duration rally from soft headline. Dec 10 core CPI at 0.20% or lower = close TIP/IEF, press steepener. Dec 23 Nov PCE core at 0.35% or higher = firms 2027 hike path. 5Y breakeven closing below 2.10% = add outright TIP."
+    },
+    {
+      "id": "ai-trade-bifurcation",
+      "label": "AI Trade - NVDA/AVGO Pair Cut to Half; Stake Odds Fell to 19.4%",
+      "first_seen": "2026-07-31",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "US government stake-in-Nvidia odds fell to 19.4% from 28.4% — a 9-point drop — as Trump backed Huang's reinstatement as CEO. That probability decline alone justified cutting the pair to half size. A House Republican called Trump's intervention 'not appropriate,' keeping congressional heat alive; treat lower policy-punishment odds as a working view, not settled. Structural China-revenue impairment remains and justifies half size. Huang testimony on Capitol Hill reported as imminent but date unconfirmed. AVGO carries neither risk. Full close/rebuild rules apply once hearing date is confirmed.",
+      "tell": "Huang testimony confirmed and smooth = close remaining half (squeeze risk dominant). Fifth Amendment plea or new chip-diversion detail = rebuild to full. Nvidia GTC mid-March 2027 with no policy action = close pair. Stake odds recovering above 28% = reassess size-up."
+    },
+    {
+      "id": "hormuz-oil-stagflation-shock",
+      "label": "Gulf Escalation & Oil - Call Spread Let Expire; Netanyahu Out at 84%",
+      "first_seen": "2026-07-20",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "WTI at $82; Gaza international force approved under US pressure; Netanyahu-out odds rose to 84% (from 73%) and Eisenkot next-PM at 88.5% — de-escalation path is now more likely. China factory activity contracted for a second month, adding to oversupply. WTI/USO call spread: let expire (surplus dominant through further escalation). XLE previously exited in full. VLO/MPC held for cheap-feedstock tailwind. Rebuild energy exposure only on confirmed Hormuz disruption or WTI above $110.",
+      "tell": "Confirmed Hormuz disruption or WTI above $110 = rebuild XLE, size up call spread. Eisenkot takes office with no strike and planning reports fade = theme resolved. WTI sustaining below $82 through further escalation = surplus fully dominant."
+    },
+    {
+      "id": "real-yield-tips-rotation",
+      "label": "Real Yield / TIPS Trade - Hold; Add Trigger Still Live at 2.10%",
+      "first_seen": "2026-11-16",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "5Y breakeven at 2.16% — below the 10-year median of 2.21% but above the 2.10% outright-TIP add trigger (Nov 24 low was 2.11%, bounced). 10Y real yield at 2.73% (fell from 2.79%, still 99th percentile of the decade). Long TIP / short IEF held. Oil-driven breakeven decline is the reversible part of the rates rally; core run-rate near 3.6% is the structural edge. ZROZ avoided (heavy December supply, $41T debt odds 37.5%). Add trigger stays live through Dec 10; a soft gasoline-driven headline CPI is the most likely path to hitting it.",
+      "tell": "5Y breakeven closing below 2.10% before Dec 10 = add outright TIP. Dec 10 core CPI at 0.20% or lower = close TIP/IEF, press steepener. 5Y breakeven recovering above 2.46% = long TIP/short IEF strengthens. Real yields breaking above 2.95% decade high = reassess size."
+    },
+    {
+      "id": "defense-war-spending",
+      "label": "Defense Overweight - XAR Long; Dec 11 Shutdown = Near-Term Contract Risk",
+      "first_seen": "2026-11-18",
+      "last_updated": "2026-11-30",
+      "status": "intact",
+      "stance": "NATO-Russia clash priced at 12.5% (up from 11.5%). XAR overweight maintained. Dec 11 funding deadline is the one near-term risk: a shutdown would delay contract payments. Senate Democratic leadership fight (Van Hollen reports north of 15 votes to replace Schumer, vote days away) makes shutdown more likely. European security burden remains elevated: US troop-posture review delayed, EU budget summit cut short, Le Pen at 45% for April 2027 France election. No new military escalation but structural demand unchanged.",
+      "tell": "Supplemental defense spending bill introduced in Congress = confirms thesis, hold XAR. Dec 11 shutdown extending past 2 weeks and materially delaying contract payments = reassess near-term size. Gulf and Ukraine simultaneously de-escalate = reassess overweight."
+    },
+    {
+      "id": "spacex-ipo-supply-drag",
+      "label": "SpaceX IPO - Megacap Supply Overhang; 98.8% Odds Largest 2026 IPO",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "status": "building",
+      "stance": "Prediction markets put SpaceX at 98.8% odds of being 2026's largest IPO — the listing is treated as near-certain. SpaceX and Tesla reported near a deal ahead of Tesla's Dec 3 shareholder meeting; deal terms not yet public. Tesla deploying cash or shares into SpaceX at a pre-IPO valuation would be a poor use of capital; a SpaceX-funded deal would help Tesla. A SpaceX listing adds large new supply competing for the same growth and AI capital pool. Megacap underweight held; size-up trigger is confirmed pricing or index-inclusion treatment. ORCL still avoided as the most debt-funded AI capex name, most exposed to 3.77% HY spreads at the 96th percentile.",
+      "tell": "SpaceX IPO pricing confirmed or index-inclusion treatment announced = increase megacap underweight. Tesla Dec 3 meeting reveals dilutive capital deployment into SpaceX = negative TSLA read. SpaceX IPO pulled or delayed materially = theme fades."
+    }
+  ],
+  "dropped": [
+    {
+      "id": "anthropic-ipo-ai-supply",
+      "reason": "displaced at cap by spacex-ipo-supply-drag; SpaceX is the more imminent and better-evidenced supply overhang; Anthropic filing remains speculative"
+    }
+  ]
+}
