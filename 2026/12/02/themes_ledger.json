@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-02",
+  "themes": [
+    {
+      "id": "equity-rate-reconciliation",
+      "label": "Equity-Rate Reconciliation - Full Puts Held; HY at 3.60%",
+      "first_seen": "2026-10-07",
+      "last_updated": "2026-12-02",
+      "status": "building",
+      "stance": "HY spreads fell to 3.60% from 3.77% in two sessions — still at the 94th percentile of the last 3 years and ~100bp wider over 3 months (bigger than 94% of past 3-month moves). The easing moves away from the 4.00% take-profit level and nowhere near the 3.20% reassessment level. AI-bubble-burst odds fell to 10.8% from 15%; market is calm, credit is not. NFCI tightened for 10 straight weeks (-0.516 to -0.444) but remains loose. Full SPY/QQQ puts held.",
+      "tell": "HY falling back below 3.20% while real yields stay high = reassess full-hedge thesis. HY reaching 4.00% = take profits on one-third of puts, roll strikes down. Dec 23 Q3 corporate profits weak with HY at/above 3.50% = maintain full hedges."
+    },
+    {
+      "id": "front-end-2027-repricing",
+      "label": "2027 Hike Path Repricing - Steepener Stopped Out; Stand Aside in Bills",
+      "first_seen": "2026-11-20",
+      "last_updated": "2026-12-02",
+      "status": "inflecting",
+      "stance": "2s10s fell from 30bp to 19bp in two weeks, triggering the 20bp stop — steepener closed. The move was bear flattening (front end up most), consistent with hawkish Fed bets and dollar strength. 2Y at 4.74% already prices ~2 more 2027 hikes beyond December. December hike at 94% and no 2026 cuts at 99% are settled. No new flattener either; call is to hold T-bills and stand aside. Continuing-claims spike fully reversed (1.792M to 1.697M).",
+      "tell": "Dec 4 unemployment at 4.3% or higher AND 2Y back below 4.60% = rebuild steepener. Dec 9 hawkish 2027 dots with 2Y above 4.74% = confirms front-end pressure, no steepener. Dec 10 core CPI at 0.20% or lower = front end rallies hard, reassess bills vs. steepener."
+    },
+    {
+      "id": "core-inflation-trajectory",
+      "label": "Core Inflation Trajectory - Three Straight 0.30% Prints; Dec 10 Test",
+      "first_seen": "2026-06-12",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "October core CPI +0.30% MoM; 3-month pace firmed to ~3.7% annualized on three straight ~0.3% prints, vs. 2.9% y/y. Core PCE 3-month annualized pace ~3.6%. M2 growing ~6.9% annualized since January. Eurozone 2026 inflation at 3.1% or higher priced at 93%. 5Y breakeven at 2.17%, bounced off 2.11% Nov 24 low, never closed below the 2.10% add trigger. TIP/IEF held. Dec 10 core CPI is the next test; no new print since October.",
+      "tell": "Dec 10 core CPI at 0.30% or higher = confirms TIP call, fade any duration rally from soft headline. Dec 10 core CPI at 0.20% or lower = close TIP/IEF, press steepener if 2Y below 4.60%. Dec 23 Nov PCE core at 0.35% or higher = firms 2027 hike path."
+    },
+    {
+      "id": "ai-trade-bifurcation",
+      "label": "AI Trade - NVDA/AVGO at Three-Quarters; Stake Odds Rose to 24.6%",
+      "first_seen": "2026-07-31",
+      "last_updated": "2026-12-02",
+      "status": "inflecting",
+      "stance": "Huang testimony went badly: lawmakers cited 'willful blindness,' he disclosed a suspected Chinese spy had unmonitored device access, and US government stake-in-Nvidia odds rose to 24.6% from 19.4% — a 5-point rise reversing last week's 9-point drop. NVDA/AVGO pair moved to three-quarters size (was half). Full rebuild waits for Fifth Amendment plea, new diversion detail, or odds above 28%. AVGO carries AI demand without policy risk. Permitting reform passage reinforces rotation to AI power infrastructure (PWR, GEV, WMB) over chips.",
+      "tell": "Stake odds above 28% = rebuild pair to full, add short-dated NVDA puts. Odds back below 20% with no further hearings = cut to half. Nvidia GTC mid-March 2027 with no policy action = close pair."
+    },
+    {
+      "id": "hormuz-oil-stagflation-shock",
+      "label": "Gulf Escalation & Oil - Fading Toward Resolution; Eisenkot at 91.5%",
+      "first_seen": "2026-07-20",
+      "last_updated": "2026-12-02",
+      "status": "fading",
+      "stance": "Eisenkot reached a coalition deal with Bennett and Lapid; Netanyahu-out odds at 87.5%, Eisenkot next-PM at 91.5%. CNBC reports oil leaking past the US blockade of Iran. WTI at $82, down 11% from $92 on Nov 12. Gulf de-escalation path now more likely; XLE previously exited, call spread let expire. VLO/MPC held for cheap-feedstock tailwind. Rebuild energy exposure only on confirmed Hormuz disruption or WTI above $110.",
+      "tell": "Confirmed Hormuz disruption or WTI above $110 = rebuild XLE, size up call spread. Eisenkot takes office with no strike and planning reports fade = theme resolved. WTI sustaining below $82 through further escalation = surplus fully dominant."
+    },
+    {
+      "id": "real-yield-tips-rotation",
+      "label": "Real Yield / TIPS Trade - Hold; Add Trigger Still Live at 2.10%",
+      "first_seen": "2026-11-16",
+      "last_updated": "2026-11-30",
+      "status": "inflecting",
+      "stance": "5Y breakeven at 2.17%, near 10-year median of 2.21%; bounced off 2.11% Nov 24 low, never closed below the 2.10% add trigger. 10Y real yield near 2.73% (99th percentile of the decade). Long TIP / short IEF held. Oil-driven breakeven decline is the reversible component; core 3-month pace running ~3.7% annualized is the structural edge. ZROZ avoided (heavy December supply, $41T debt odds 40%). Add trigger stays live through Dec 10.",
+      "tell": "5Y breakeven closing below 2.10% before Dec 10 = add outright TIP. Dec 10 core CPI at 0.20% or lower = close TIP/IEF. 5Y breakeven recovering above 2.46% = long TIP/short IEF strengthens. Real yields breaking above 2.95% decade high = reassess size."
+    },
+    {
+      "id": "defense-war-spending",
+      "label": "Defense Overweight - XAR Cut by a Third; Iran-War Funding Inside CR",
+      "first_seen": "2026-11-18",
+      "last_updated": "2026-12-02",
+      "status": "inflecting",
+      "stance": "XAR overweight cut by one-third: Schumer's Senate leadership win removed the leadership fight as a shutdown driver, and the Gulf is calming — meeting half of the prior 'both theaters de-escalate' test. Iran-war funding limits now attached to the CR; Democrats take the Senate in January. NATO-Russia clash odds fell to 8.5% from 12.5%, mostly mechanical (fewer days to Dec 31 expiry). Remaining overweight rests on Ukraine/NATO structural demand. Le Pen at 47% for France 2027 and European security burden still elevated.",
+      "tell": "Supplemental defense spending bill introduced in Congress = confirms thesis, hold remaining XAR. Gulf and Ukraine simultaneously de-escalate = reassess remaining overweight. CR shutdown extending past 2 weeks and materially delaying contract payments = reassess size."
+    },
+    {
+      "id": "spacex-ipo-supply-drag",
+      "label": "SpaceX IPO - Megacap Supply Overhang; Amazon Leo Clips Starlink Pre-IPO",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-12-02",
+      "status": "building",
+      "stance": "SpaceX largest-2026-IPO odds at 98.75% — listing expected within ~four weeks. Amazon Leo won Allegiant (last major US carrier without in-flight Wi-Fi), a small competitive data point against Starlink ahead of the listing. Megacap underweight held; ORCL still avoided as most debt-funded AI capex name. Supply from a SpaceX listing competes directly with the same growth/AI capital pool.",
+      "tell": "SpaceX IPO pricing confirmed or index-inclusion treatment announced = increase megacap underweight. SpaceX IPO pulled or delayed materially = theme fades. Tesla Dec 3 meeting reveals dilutive capital deployment into SpaceX = negative TSLA read."
+    }
+  ],
+  "dropped": []
+}
